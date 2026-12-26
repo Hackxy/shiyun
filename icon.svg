@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E6F5E"/>
+      <stop offset="100%" stop-color="#1B483C"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#EFE7D5"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6C98F"/>
+      <stop offset="100%" stop-color="#C69D55"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="4"/>
+  <rect x="92" y="88" width="328" height="336" rx="28" fill="url(#paper)"/>
+  <line x1="138" y1="88" x2="138" y2="424" stroke="#D5C8AE" stroke-width="3"/>
+  <rect x="92" y="142" width="46" height="4" fill="#C9B99B"/>
+  <rect x="92" y="218" width="46" height="4" fill="#C9B99B"/>
+  <rect x="92" y="294" width="46" height="4" fill="#C9B99B"/>
+  <rect x="92" y="370" width="46" height="4" fill="#C9B99B"/>
+  <path d="M140 388 Q210 342 276 372 T418 362 L418 396 Q418 424 390 424 L140 424 Z" fill="#2E6F5E" fill-opacity="0.14"/>
+  <line x1="364" y1="132" x2="364" y2="338" stroke="#E0D5BF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="186" y1="132" x2="186" y2="338" stroke="#E0D5BF" stroke-width="3" stroke-linecap="round"/>
+  <text x="276" y="294" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun','STSong',serif" font-size="168" font-weight="700" fill="#1F4F42">诗</text>
+  <rect x="318" y="316" width="62" height="62" rx="12" fill="#C0392B"/>
+  <rect x="323" y="321" width="52" height="52" rx="8" fill="none" stroke="#F8E7E5" stroke-width="2" stroke-opacity="0.7"/>
+  <text x="349" y="361" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="34" font-weight="700" fill="#FCF9F2">韵</text>
+</svg>

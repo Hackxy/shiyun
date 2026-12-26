@@ -1,0 +1,14 @@
+{
+  "name": "诗韵全学段 · 部编版中小学古诗文234篇全集",
+  "short_name": "诗韵全学段",
+  "description": "人教部编版小学111首+初中88首+文言文35篇，带精准注音、平仄节拍范读、跟读评测与艾宾浩斯科学背诵。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F1E5",
+  "theme_color": "#2E6F5E",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
